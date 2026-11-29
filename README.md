@@ -20,7 +20,7 @@ You get a working app, not an empty folder: a Jellyfin client, settings read fro
 ## Contents
 
 - [Use it in a minute](#use-it-in-a-minute)
-- [What is in the box](#whats-in-the-box)
+- [What is in the box](#what-is-in-the-box)
 - [Is this the right template?](#is-this-the-right-template)
 - [Working with an AI coding agent](#working-with-an-ai-coding-agent)
 - [Contributing and licence](#contributing-and-licence)
