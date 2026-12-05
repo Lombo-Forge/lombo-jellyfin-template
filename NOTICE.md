@@ -9,7 +9,7 @@ works with.
 ## Credits
 
 - Cinzel (type for the banner): SIL Open Font License 1.1.
-- Talks to Jellyfin over its HTTP API, as documented by that project. No Jellyfin code is included.
+- Talks to Jellyfin (GPL-2.0) over its HTTP API, as documented by that project. No Jellyfin code is included.
 
 ### When you make your own app from this template
 
