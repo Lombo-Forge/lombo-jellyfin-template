@@ -8,7 +8,15 @@ works with.
 
 ## Credits
 
-Add third-party data, fonts, icons and code here, with their licences. Examples to keep when used:
+- Cinzel (type for the banner): SIL Open Font License 1.1.
+- Talks to Jellyfin over its HTTP API, as documented by that project. No Jellyfin code is included.
 
-- Cinzel (type for banners): SIL Open Font License 1.1.
+### When you make your own app from this template
+
+Add third-party data, fonts, icons and code your app uses here, with their licences, and remove any line above that
+no longer applies. **The block below is an example of the format only. It is not a credit for this repository; do not
+copy it unless your app really uses that data.**
+
+```text
 - DB-IP Lite country data: CC BY 4.0, "IP geolocation by DB-IP.com". Download it at run time; never commit the file.
+```
