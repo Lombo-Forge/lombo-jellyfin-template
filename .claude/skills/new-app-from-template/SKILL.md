@@ -18,6 +18,8 @@ description: Turn this Lombo-Forge template into a new Jellyfin companion app. U
 6. **Keep safe defaults:** `DRY_RUN` true, `plan` changes nothing.
 7. **Fill in** the README (one sentence, a screenshot of `plan`, the settings), `.env.example`
    (one comment line per setting) and `NOTICE.md`.
+   Two levels, always: the quick start alone must give real value, and "Go further" points to every way to
+   extend it (settings, a dashboard page if the app writes files or has an API, the `adapt` skill, the hub's map).
 8. **Verify:** `pytest -q`, `sh scripts/leak-check.sh`, then `doctor` and `plan` against a throwaway
    Jellyfin container. Say plainly which of these you ran and which you could not.
 9. **Branding:** follow `docs/branding.md` (the Lombo L in every icon) when making the icon and banner.
